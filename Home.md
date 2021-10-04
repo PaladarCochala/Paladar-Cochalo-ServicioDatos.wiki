@@ -1,5 +1,5 @@
 # **Bienvenido a Paladar-Cochalo-ServicioDatos wiki!**
-## **Nombracion de ramas o branchs dentro del repositorio**
+## **Nombración de ramas o branchs dentro del repositorio**
 Acronimo Contexto de la Rama
 
 > `FT = Feature`
